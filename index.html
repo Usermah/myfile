@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farm2Market - Connecting Farmers & Buyers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">🌾 Farm2Market</div>
+    <nav id="nav-links">
+      <a href="#home">Home</a>
+      <a href="#farmers">Farmers</a>
+      <a href="#buyers">Buyers</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <h1>Connecting Farmers with Buyers</h1>
+    <p>Fresh produce straight from the farm to your doorstep.</p>
+    <a href="#contact" class="btn">Get Started</a>
+  </section>
+
+  <!-- Farmers Section -->
+  <section id="farmers" class="content-section">
+    <h2>For Farmers</h2>
+    <p>List your crops, reach more buyers, and grow your business.</p>
+    <div class="card-container">
+      <div class="card">
+        <h3>Easy Listing</h3>
+        <p>Upload details of your crops with just a few clicks.</p>
+      </div>
+      <div class="card">
+        <h3>Wide Market</h3>
+        <p>Connect with buyers across the region.</p>
+      </div>
+      <div class="card">
+        <h3>Fair Prices</h3>
+        <p>Get the right value for your hard work.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Buyers Section -->
+  <section id="buyers" class="content-section alt-bg">
+    <h2>For Buyers</h2>
+    <p>Find fresh and affordable produce directly from trusted farmers.</p>
+    <div class="card-container">
+      <div class="card">
+        <h3>Fresh Produce</h3>
+        <p>Buy straight from the source for guaranteed freshness.</p>
+      </div>
+      <div class="card">
+        <h3>Affordable</h3>
+        <p>Cut middlemen costs and save money.</p>
+      </div>
+      <div class="card">
+        <h3>Trusted Farmers</h3>
+        <p>Work with verified farmers in your area.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="content-section">
+    <h2>Get in Touch</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send</button>
+    </form>
+    <p id="formStatus"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Farm2Market | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
